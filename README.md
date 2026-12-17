@@ -44,6 +44,11 @@
   <img src="https://github.com/user-attachments/assets/138db272-ebfb-48ce-82e5-dcbd7d0b7c9a" alt="beans" width="300"
 </div>
 
+
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6ae4938b-136c-493e-97ae-73c179b00187" alt="border2" width="90"
+  <img src="https://github.com/user-attachments/assets/6ae4938b-136c-493e-97ae-73c179b00187" alt="border2" width="490"
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/09ad97c5-7274-4564-999b-8d67a6bfc336" alt="Background2" width="480"
 </div>
