@@ -14,6 +14,10 @@
 [<img alt="Vinestaff" width="230" src="https://github.com/user-attachments/assets/307c5295-9e19-4483-b083-17fd323b6fd6" />](https://github.com/SILE-NCE)
 [<img alt="Medkit" width="230" src="https://github.com/user-attachments/assets/381e56dc-0960-4802-88df-d079b33e4c8b" />](https://github.com/Symptoms-of-Devotion)
 
+<img src="https://readme-typing-svg.demolab.com/?lines=You're+my+sugar;after+dinner;My+number+one+breadwinner;Ain't+nobody+else;like+you!;And+I+simply;like+to+say;I+love+you!;And+thank+you;for+the+happy+girl+you+see!;You+may+not+be+perfection;Ah,+but+honey;You're+close+enough+for+me;You're+the+love+song;That+I+sing;Yes,+you're+my+everything!;The+man+who+made;my+dreams+come+true!&font=Indie+Flower&center=true&width=230&height=30&color=FF82A4&duration=2200&pause=900">
+
+<img src="https://readme-typing-svg.demolab.com/?lines=I+know+I+stand+in+line+until;you+think+you+have+the+time;To+spend+an+evening+with+me;And+if+we+go+some;place+to+dance,+I+know+that;there's+a+chance+you;won't+be+leaving+with+me;Then+afterwards+we+drop;into+a+quiet+place;and+have+a+drink+or+two;And+then+I+go+and;spoil+it+all+by+saying;somethin'+stupid+like,;'I+love+you';I+can+see+it+in;your+eyes,+that+you;despise+the+same+old+lies;You+heard+the+night+before&font=Indie+Flower&center=true&width=240&height=30&color=54C9AC&duration=2200&pause=900">
+
 <div></div>
 <table>
 <tr>
