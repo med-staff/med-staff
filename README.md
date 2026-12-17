@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/e35c8eb7-583c-4dcc-9b43-a3d9c78fb50e" alt="Background1" width="390"
+  <img src="https://github.com/user-attachments/assets/e35c8eb7-583c-4dcc-9b43-a3d9c78fb50e" alt="border1" width="390"
 </div>
 
 <div></div>
@@ -35,8 +35,15 @@
 </table>
 </div> 
 
-
 </td>
 </tr>
 </table>
 </div> 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/138db272-ebfb-48ce-82e5-dcbd7d0b7c9a" alt="beans" width="300"
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6ae4938b-136c-493e-97ae-73c179b00187" alt="border2" width="90"
+</div>
